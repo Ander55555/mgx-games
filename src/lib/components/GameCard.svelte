@@ -1,25 +1,24 @@
 <script>
-	import { goto } from '$app/navigation';
-
 	export let game = {};
-	const slug = game.slug;
-
-	function gotoGame() {
-		goto(`/play/${slug}`);
-	}
 </script>
 
-<div class="card" on:click={gotoGame} title={game.name}>
-	<div class="image-wrapper">
-		<img src={game.image} alt={game.name} />
+<a href={`/play/${game.slug}`} class="card-link">
+	<div class="card" title={game.name}>
+		<div class="image-wrapper">
+			<img src={game.image} alt={game.name} />
+		</div>
+		<div class="info">
+			<h4 class="gameTitle">{game.name}</h4>
+			<p class="gameCreator">{game.creator}</p>
+		</div>
 	</div>
-	<div class="info">
-		<h4 class="gameTitle">{game.name}</h4>
-		<p class="gameCreator">{game.creator}</p>
-	</div>
-</div>
+</a>
 
 <style>
+	.card-link {
+		text-decoration: none; /* remove default link styling */
+	}
+
 	.card {
 		width: 220px;
 		height: 280px;
