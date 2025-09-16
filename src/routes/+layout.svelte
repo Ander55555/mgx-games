@@ -1,5 +1,6 @@
 <script>
-	import { NavBar, CSS, Footer, Favicon } from '$lib';
+	import { NavBar, Footer, Favicon } from '$lib';
+	import '../app.css'
 </script>
 
 <svelte:head>
