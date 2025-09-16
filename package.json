@@ -26,6 +26,7 @@
 		]
 	},
 	"dependencies": {
+		"@sveltejs/adapter-vercel": "^5.10.2",
 		"cheerio": "^1.1.2"
 	}
 }

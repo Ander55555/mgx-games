@@ -10,9 +10,6 @@
 		<a href="/">
 			<span class="icon">🏡</span> Home
 		</a>
-		<a href="/dmca">
-			<span class="icon">⚖️</span> DMCA
-		</a>
 	</div>
 </nav>
 
