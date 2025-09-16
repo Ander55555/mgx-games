@@ -6,9 +6,11 @@
 	<h1 class="title">Hammerhead Games</h1>
 	<div class="cards-container">
 		{#each Games as game (game.name)}
-			<div class="card-wrapper">
-				<GameCard {game} />
-			</div>
+			{#if game.visible}
+				<div class="card-wrapper">
+					<GameCard {game} />
+				</div>
+			{/if}
 		{/each}
 	</div>
 </main>
