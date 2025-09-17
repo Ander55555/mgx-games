@@ -1,3 +1,8 @@
-# allow crawling everything by default
 User-agent: *
-Disallow: /games/html
+
+Disallow: /games/
+Allow: /images/
+
+Sitemap: https://hammerhead-games.vercel.app/sitemap.xml
+
+Crawl-delay: 1
