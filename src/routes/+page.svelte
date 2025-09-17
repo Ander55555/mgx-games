@@ -1,16 +1,24 @@
 <script>
-	import { Games, GameCard } from '$lib';
+	import { HtmlGames, HtmlGameCard, FlashGameCard, FlashGames } from '$lib';
 </script>
 
 <main>
 	<h1 class="title">Hammerhead Games</h1>
 	<div class="cards-container">
-		{#each Games as game (game.name)}
+		{#each HtmlGames as game (game.name)}
 			{#if game.visible}
 				<div class="card-wrapper">
-					<GameCard {game} />
+					<HtmlGameCard {game} />
 				</div>
 			{/if}
+		{/each}
+	</div>
+	<h1 class="title">Classic Games</h1>
+	<div class="cards-container">
+		{#each FlashGames as game (game.name)}
+			<div class="card-wrapper">
+				<FlashGameCard {game} />
+			</div>
 		{/each}
 	</div>
 </main>

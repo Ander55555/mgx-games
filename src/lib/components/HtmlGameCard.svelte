@@ -2,7 +2,7 @@
 	export let game = {};
 </script>
 
-<a href={`/play/${game.slug}`} class="card-link">
+<a href={`/play/html/${game.slug}`} class="card-link">
 	<div class="card" title={game.name}>
 		<div class="image-wrapper">
 			<img src={game.image} alt={game.name} />

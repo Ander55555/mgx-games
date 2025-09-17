@@ -2,7 +2,7 @@ export default [
     {
         name: "1v1 LOL",
         slug: "1v1-lol",
-        iframePath: "/html5games2/1v1.lol",
+        iframePath: "/games/html/1v1.lol",
         image: "/images/1v1lol.webp",
         creator: "JustBuild",
         visible: true
@@ -10,7 +10,7 @@ export default [
     {
         name: "2 Minute Football",
         slug: "2-minute-football",
-        iframePath: "/html5games2/2minutefootball",
+        iframePath: "/games/html/2minutefootball",
         image: "/images/2minutefootball.webp",
         creator: "2 Minute Games",
         visible: true
@@ -18,7 +18,7 @@ export default [
     {
         name: "Among Us",
         slug: "among-us",
-        iframePath: "/html5games2/amongus",
+        iframePath: "/games/html/amongus",
         image: "/images/amoungus.webp",
         creator: "InnerSloth",
         visible: true
@@ -26,7 +26,7 @@ export default [
     {
         name: "Basket Bros",
         slug: "basket-bros",
-        iframePath: "/html5games2/basketbros",
+        iframePath: "/games/html/basketbros",
         image: "/images/basketballstars.webp",
         creator: "Echo The Coder",
         visible: true
@@ -34,7 +34,7 @@ export default [
     {
         name: "BitLife",
         slug: "bitlife",
-        iframePath: "/html5games2/bitlife",
+        iframePath: "/games/html/bitlife",
         image: "/images/bitlife.webp",
         creator: "Candywriter",
         visible: true
@@ -42,7 +42,7 @@ export default [
     {
         name: "Block Blast",
         slug: "block-blast",
-        iframePath: "/html5games2/BlockBlast",
+        iframePath: "/games/html/BlockBlast",
         image: "/images/blockblast.webp",
         creator: "Brettspiele",
         visible: true
@@ -50,7 +50,7 @@ export default [
     {
         name: "Chess",
         slug: "chess",
-        iframePath: "/html5games2/chess",
+        iframePath: "/games/html/chess",
         image: "/images/chess.webp",
         creator: "Chess.com",
         visible: true
@@ -58,7 +58,7 @@ export default [
     {
         name: "Color Switch",
         slug: "color-switch",
-        iframePath: "/html5games2/colorswitchmain",
+        iframePath: "/games/html/colorswitchmain",
         image: "/images/colorswitch.webp",
         creator: "Fortafy Games",
         visible: true
@@ -66,7 +66,7 @@ export default [
     {
         name: "Connect 4",
         slug: "connect-4",
-        iframePath: "/html5games2/connect4",
+        iframePath: "/games/html/connect4",
         image: "/images/contract.webp",
         creator: "Hasbro",
         visible: true
@@ -74,7 +74,7 @@ export default [
     {
         name: "Cookie Clicker",
         slug: "cookie-clicker",
-        iframePath: "/html5games2/cookieclickermain",
+        iframePath: "/games/html/cookieclickermain",
         image: "/images/cookieclicker.webp",
         creator: "Orteil",
         visible: true
@@ -82,7 +82,7 @@ export default [
     {
         name: "Coreball",
         slug: "coreball",
-        iframePath: "/html5games2/Coreball",
+        iframePath: "/games/html/Coreball",
         image: "/images/coreball.webp",
         creator: "Coreball Team",
         visible: true
@@ -90,7 +90,7 @@ export default [
     {
         name: "Cut The Rope",
         slug: "cut-the-rope",
-        iframePath: "/html5games2/cuttheropemaster",
+        iframePath: "/games/html/cuttheropemaster",
         image: "/images/cuttherope.webp",
         creator: "ZeptoLab",
         visible: true
@@ -98,7 +98,7 @@ export default [
     {
         name: "Cut The Rope Time Travel",
         slug: "cut-the-rope-time-travel",
-        iframePath: "/html5games2/cuttheropetimetravelmaster",
+        iframePath: "/games/html/cuttheropetimetravelmaster",
         image: "/images/cuttherope.webp",
         creator: "ZeptoLab",
         visible: true
@@ -106,7 +106,7 @@ export default [
     {
         name: "Dadish",
         slug: "dadish",
-        iframePath: "/html5games2/Dadish",
+        iframePath: "/games/html/Dadish",
         image: "/images/dadish.webp",
         creator: "Thomas K Young",
         visible: true
@@ -114,7 +114,7 @@ export default [
     {
         name: "Dadish 3",
         slug: "dadish-3",
-        iframePath: "/html5games2/Dadish3",
+        iframePath: "/games/html/Dadish3",
         image: "/images/dadish3.webp",
         creator: "Thomas K Young",
         visible: true
@@ -122,7 +122,7 @@ export default [
     {
         name: "Descent",
         slug: "descent",
-        iframePath: "/html5games2/descent",
+        iframePath: "/games/html/descent",
         image: "/images/descent.webp",
         creator: "Descent Team",
         visible: true
@@ -130,7 +130,7 @@ export default [
     {
         name: "Doodle Baseball",
         slug: "doodle-baseball",
-        iframePath: "/html5games2/doodlebaseball",
+        iframePath: "/games/html/doodlebaseball",
         image: "/images/doodlebaseball.webp",
         creator: "Doodle Games",
         visible: true
@@ -138,7 +138,7 @@ export default [
     {
         name: "Doodle Jump",
         slug: "doodle-jump",
-        iframePath: "/html5games2/doodlejumpmain",
+        iframePath: "/games/html/doodlejumpmain",
         image: "/images/doodlejump.webp",
         creator: "Lima Sky",
         visible: true
@@ -146,7 +146,7 @@ export default [
     {
         name: "Drift Boss",
         slug: "drift-boss",
-        iframePath: "/html5games2/driftbossmain",
+        iframePath: "/games/html/driftbossmain",
         image: "/images/driftboss.webp",
         creator: "Drift Boss Team",
         visible: true
@@ -154,7 +154,7 @@ export default [
     {
         name: "Drive Mad",
         slug: "drive-mad",
-        iframePath: "/html5games2/drivemadmain",
+        iframePath: "/games/html/drivemadmain",
         image: "/images/drivemad.webp",
         creator: "Drive Mad Team",
         visible: true
@@ -162,7 +162,7 @@ export default [
     {
         name: "Fruit",
         slug: "fruit",
-        iframePath: "/html5games2/fruit",
+        iframePath: "/games/html/fruit",
         image: "/images/fruit.webp",
         creator: "Fruit Team",
         visible: true
@@ -170,7 +170,7 @@ export default [
     {
         name: "Geometry Dash",
         slug: "geometry-dash",
-        iframePath: "/html5games2/geometrydash",
+        iframePath: "/games/html/geometrydash",
         image: "/images/geometrydash.webp",
         creator: "RobTop Games",
         visible: true
@@ -178,7 +178,7 @@ export default [
     {
         name: "Getaway Shootouts",
         slug: "getaway-shootouts",
-        iframePath: "/html5games2/GetawayShootouts",
+        iframePath: "/games/html/GetawayShootouts",
         image: "/images/getawayshootout.webp",
         creator: "Getaway Team",
         visible: true
@@ -186,7 +186,7 @@ export default [
     {
         name: "Gobble",
         slug: "gobble",
-        iframePath: "/html5games2/gobble",
+        iframePath: "/games/html/gobble",
         image: "/images/gobble.webp",
         creator: "Gobble Team",
         visible: true
@@ -194,7 +194,7 @@ export default [
     {
         name: "Hextris",
         slug: "hextris",
-        iframePath: "/html5games2/hextrismain",
+        iframePath: "/games/html/hextrismain",
         image: "/images/hextris.webp",
         creator: "Hextris Team",
         visible: true
@@ -202,7 +202,7 @@ export default [
     {
         name: "Hover Race Drive",
         slug: "hover-race-drive",
-        iframePath: "/html5games2/hoverracedrive",
+        iframePath: "/games/html/hoverracedrive",
         image: "/images/hoverracerdrive.webp",
         creator: "Hover Race Team",
         visible: true
@@ -210,7 +210,7 @@ export default [
     {
         name: "Idle Ants",
         slug: "idle-ants",
-        iframePath: "/html5games2/idleants",
+        iframePath: "/games/html/idleants",
         image: "/images/idleants.webp",
         creator: "Idle Ants Team",
         visible: true
@@ -218,7 +218,7 @@ export default [
     {
         name: "Interactive Buddy",
         slug: "interactive-buddy",
-        iframePath: "/html5games2/interactivebuddy",
+        iframePath: "/games/html/interactivebuddy",
         image: "/images/interactivebuddy.webp",
         creator: "Interactive Buddy Team",
         visible: false
@@ -226,7 +226,7 @@ export default [
     {
         name: "Jetpack Joyride",
         slug: "jetpack-joyride",
-        iframePath: "/html5games2/jetpackjoyride",
+        iframePath: "/games/html/jetpackjoyride",
         image: "/images/jetpack.webp",
         creator: "Halfbrick Studios",
         visible: true
@@ -234,7 +234,7 @@ export default [
     {
         name: "Learn to Fly",
         slug: "learn-to-fly",
-        iframePath: "/html5games2/L2f",
+        iframePath: "/games/html/L2f",
         image: "/images/l2f.webp",
         creator: "Light Bringer Games",
         visible: true
@@ -242,7 +242,7 @@ export default [
     {
         name: "Learn to Fly 2",
         slug: "learn-to-fly-2",
-        iframePath: "/html5games2/L2f2",
+        iframePath: "/games/html/L2f2",
         image: "/images/l2f2.webp",
         creator: "Light Bringer Games",
         visible: true
@@ -250,7 +250,7 @@ export default [
     {
         name: "Learn to Fly 3",
         slug: "learn-to-fly-3",
-        iframePath: "/html5games2/L2f3",
+        iframePath: "/games/html/L2f3",
         image: "/images/l2f3.webp",
         creator: "Light Bringer Games",
         visible: true
@@ -258,7 +258,7 @@ export default [
     {
         name: "Level Devil",
         slug: "level-devil",
-        iframePath: "/html5games2/LevelDevil",
+        iframePath: "/games/html/LevelDevil",
         image: "/images/leveldevil.webp",
         creator: "Level Devil Team",
         visible: true
@@ -266,7 +266,7 @@ export default [
     {
         name: "Minecraft",
         slug: "minecraft",
-        iframePath: "/html5games2/minecraft",
+        iframePath: "/games/html/minecraft",
         image: "/images/minecraftlogo.webp",
         creator: "Mojang Studios",
         visible: true
@@ -274,7 +274,7 @@ export default [
     {
         name: "Moto Road Rash 3D",
         slug: "moto-road-rash-3d",
-        iframePath: "/html5games2/motoroadrash3d",
+        iframePath: "/games/html/motoroadrash3d",
         image: "/images/motoroadrash3d.webp",
         creator: "Moto Road Rash Team",
         visible: true
@@ -282,7 +282,7 @@ export default [
     {
         name: "Moto X3M 2",
         slug: "moto-x3m-2",
-        iframePath: "/html5games2/motox3m2main",
+        iframePath: "/games/html/motox3m2main",
         image: "/images/x3m2.webp",
         creator: "Moto X3M Team",
         visible: true
@@ -290,7 +290,7 @@ export default [
     {
         name: "Moto X3M",
         slug: "moto-x3m",
-        iframePath: "/html5games2/motox3mmain",
+        iframePath: "/games/html/motox3mmain",
         image: "/images/motox3m.webp",
         creator: "Moto X3M Team",
         visible: true
@@ -298,7 +298,7 @@ export default [
     {
         name: "Moto X3M Pool",
         slug: "moto-x3m-pool",
-        iframePath: "/html5games2/motox3mpool",
+        iframePath: "/games/html/motox3mpool",
         image: "/images/motox3m.webp",
         creator: "Moto X3M Team",
         visible: true
@@ -306,7 +306,7 @@ export default [
     {
         name: "Moto X3M Spooky",
         slug: "moto-x3m-spooky",
-        iframePath: "/html5games2/motox3mspooky",
+        iframePath: "/games/html/motox3mspooky",
         image: "/images/motox3m.webp",
         creator: "Moto X3M Team",
         visible: true
@@ -314,7 +314,7 @@ export default [
     {
         name: "Murder",
         slug: "murder",
-        iframePath: "/html5games2/Murder",
+        iframePath: "/games/html/Murder",
         image: "/images/murder.webp",
         creator: "Murder Team",
         visible: true
@@ -322,7 +322,7 @@ export default [
     {
         name: "Paper.io 2",
         slug: "paper-io-2",
-        iframePath: "/html5games2/paperio2",
+        iframePath: "/games/html/paperio2",
         image: "/images/paperio2.webp",
         creator: "Voodoo",
         visible: false
@@ -330,7 +330,7 @@ export default [
     {
         name: "Ragdoll Hit",
         slug: "ragdoll-hit",
-        iframePath: "/html5games2/ragdollhit",
+        iframePath: "/games/html/ragdollhit",
         image: "/images/ragdollhit.webp",
         creator: "Ragdoll Hit Team",
         visible: true
@@ -338,7 +338,7 @@ export default [
     {
         name: "Retro Bowl",
         slug: "retro-bowl",
-        iframePath: "/html5games2/retrobowl",
+        iframePath: "/games/html/retrobowl",
         image: "/images/retrobowl.webp",
         creator: "New Star Games",
         visible: true
@@ -346,7 +346,7 @@ export default [
     {
         name: "Rooftop Snipers 2",
         slug: "rooftop-snipers-2",
-        iframePath: "/html5games2/rooftopsnipers2main",
+        iframePath: "/games/html/rooftopsnipers2main",
         image: "/images/rooftopsnipers2.webp",
         creator: "Rooftop Snipers Team",
         visible: true
@@ -354,7 +354,7 @@ export default [
     {
         name: "Skywire",
         slug: "skywire",
-        iframePath: "/html5games2/skywiremain",
+        iframePath: "/games/html/skywiremain",
         image: "/images/skywire.webp",
         creator: "Skywire Team",
         visible: false
@@ -362,7 +362,7 @@ export default [
     {
         name: "Skywire 2",
         slug: "skywire-2",
-        iframePath: "/html5games2/skywire2main",
+        iframePath: "/games/html/skywire2main",
         image: "/images/skywire2.webp",
         creator: "Skywire Team",
         visible: false
@@ -370,7 +370,7 @@ export default [
     {
         name: "Slice Master",
         slug: "slice-master",
-        iframePath: "/html5games2/slicemaster",
+        iframePath: "/games/html/slicemaster",
         image: "/images/slicemaster.webp",
         creator: "Slice Master Team",
         visible: true
@@ -378,7 +378,7 @@ export default [
     {
         name: "Slime Laboratory",
         slug: "slime-laboratory",
-        iframePath: "/html5games2/slimelaboratory",
+        iframePath: "/games/html/slimelaboratory",
         image: "/images/slimelaboratory.webp",
         creator: "Slime Laboratory Team",
         visible: true
@@ -386,7 +386,7 @@ export default [
     {
         name: "Slope",
         slug: "slope",
-        iframePath: "/html5games2/Slope",
+        iframePath: "/games/html/Slope",
         image: "/images/slope.webp",
         creator: "Slope Team",
         visible: true
@@ -394,7 +394,7 @@ export default [
     {
         name: "Slope 2",
         slug: "slope-2",
-        iframePath: "/html5games2/Slope2",
+        iframePath: "/games/html/Slope2",
         image: "/images/slope.webp",
         creator: "Slope Team",
         visible: true
@@ -402,7 +402,7 @@ export default [
     {
         name: "Snak.ee",
         slug: "snak-ee",
-        iframePath: "/html5games2/snak.ee",
+        iframePath: "/games/html/snak.ee",
         image: "/images/googlesnake.webp",
         creator: "Snak.ee Team",
         visible: true
@@ -410,7 +410,7 @@ export default [
     {
         name: "Snow Rider",
         slug: "snow-rider",
-        iframePath: "/html5games2/snowrider",
+        iframePath: "/games/html/snowrider",
         image: "/images/snowrider.webp",
         creator: "Snow Rider Team",
         visible: true
@@ -418,7 +418,7 @@ export default [
     {
         name: "Soccer Random",
         slug: "soccer-random",
-        iframePath: "/html5games2/soccerrandom",
+        iframePath: "/games/html/soccerrandom",
         image: "/images/soccerrandom.webp",
         creator: "Soccer Random Team",
         visible: true
@@ -426,7 +426,7 @@ export default [
     {
         name: "Stack",
         slug: "stack",
-        iframePath: "/html5games2/stackmain",
+        iframePath: "/games/html/stackmain",
         image: "/images/stack.webp",
         creator: "Stack Team",
         visible: true
@@ -434,7 +434,7 @@ export default [
     {
         name: "Stacktris",
         slug: "stacktris",
-        iframePath: "/html5games2/stacktris",
+        iframePath: "/games/html/stacktris",
         image: "/images/stacktris.webp",
         creator: "Stacktris Team",
         visible: true
@@ -442,7 +442,7 @@ export default [
     {
         name: "Stickman Hook",
         slug: "stickman-hook",
-        iframePath: "/html5games2/stickmanhookmain",
+        iframePath: "/games/html/stickmanhookmain",
         image: "/images/stickmanhook.webp",
         creator: "Stickman Hook Team",
         visible: true
@@ -450,7 +450,7 @@ export default [
     {
         name: "Subway Surfers",
         slug: "subway-surfers",
-        iframePath: "/html5games2/subwaysurfers",
+        iframePath: "/games/html/subwaysurfers",
         image: "/images/subwaysurfers.webp",
         creator: "SYBO Games",
         visible: true
@@ -458,7 +458,7 @@ export default [
     {
         name: "Superhot",
         slug: "superhot",
-        iframePath: "/html5games2/superhotmain",
+        iframePath: "/games/html/superhotmain",
         image: "/images/superhot.webp",
         creator: "SUPERHOT Team",
         visible: false
@@ -466,7 +466,7 @@ export default [
     {
         name: "Table Tennis World Tour",
         slug: "table-tennis-world-tour",
-        iframePath: "/html5games2/TableTennisWorldTour",
+        iframePath: "/games/html/TableTennisWorldTour",
         image: "/images/tabletennisworldtour.webp",
         creator: "Table Tennis Team",
         visible: true
@@ -474,7 +474,7 @@ export default [
     {
         name: "Tag",
         slug: "tag",
-        iframePath: "/html5games2/Tag",
+        iframePath: "/games/html/Tag",
         image: "/images/tag.webp",
         creator: "Tag Team",
         visible: true
@@ -482,7 +482,7 @@ export default [
     {
         name: "Tag 2",
         slug: "tag-2",
-        iframePath: "/html5games2/Tag2",
+        iframePath: "/games/html/Tag2",
         image: "/images/tag2.webp",
         creator: "Tag Team",
         visible: true
@@ -490,7 +490,7 @@ export default [
     {
         name: "The Impossible Quiz 2",
         slug: "the-impossible-quiz-2",
-        iframePath: "/html5games2/theimpossiblequiz2main",
+        iframePath: "/games/html/theimpossiblequiz2main",
         image: "/images/theimpossiblequiz2.webp",
         creator: "Splapp-me-do",
         visible: false
@@ -498,7 +498,7 @@ export default [
     {
         name: "The Impossible Quiz",
         slug: "the-impossible-quiz",
-        iframePath: "/html5games2/theimpossiblequizmain",
+        iframePath: "/games/html/theimpossiblequizmain",
         image: "/images/theimpossiblequiz.webp",
         creator: "Splapp-me-do",
         visible: false
@@ -506,7 +506,7 @@ export default [
     {
         name: "There Is No Game",
         slug: "there-is-no-game",
-        iframePath: "/html5games2/thereisnogamemain",
+        iframePath: "/games/html/thereisnogamemain",
         image: "/images/thereisnogame.webp",
         creator: "Draw Me A Pixel",
         visible: false
@@ -514,7 +514,7 @@ export default [
     {
         name: "Tiny Fishing",
         slug: "tiny-fishing",
-        iframePath: "/html5games2/tinyfishingmain",
+        iframePath: "/games/html/tinyfishingmain",
         image: "/images/tinyfishing.webp",
         creator: "Tiny Fishing Team",
         visible: true
@@ -522,7 +522,7 @@ export default [
     {
         name: "Tunnel Rush",
         slug: "tunnel-rush",
-        iframePath: "/html5games2/tunnelrush",
+        iframePath: "/games/html/tunnelrush",
         image: "/images/tunnelrush.webp",
         creator: "Tunnel Rush Team",
         visible: false
@@ -530,7 +530,7 @@ export default [
     {
         name: "Vex",
         slug: "vex",
-        iframePath: "/html5games2/vexmain",
+        iframePath: "/games/html/vexmain",
         image: "/images/vex.webp",
         creator: "Vex Team",
         visible: false
@@ -538,7 +538,7 @@ export default [
     {
         name: "Vex 2",
         slug: "vex-2",
-        iframePath: "/html5games2/vex2main",
+        iframePath: "/games/html/vex2main",
         image: "/images/vex2.webp",
         creator: "Vex Team",
         visible: false
@@ -546,7 +546,7 @@ export default [
     {
         name: "Vex 3",
         slug: "vex-3",
-        iframePath: "/html5games2/vex3main",
+        iframePath: "/games/html/vex3main",
         image: "/images/vex3.webp",
         creator: "Vex Team",
         visible: false
@@ -554,7 +554,7 @@ export default [
     {
         name: "Vex 4",
         slug: "vex-4",
-        iframePath: "/html5games2/vex4main",
+        iframePath: "/games/html/vex4main",
         image: "/images/vex4.webp",
         creator: "Vex Team",
         visible: false
@@ -562,7 +562,7 @@ export default [
     {
         name: "Vex 5",
         slug: "vex-5",
-        iframePath: "/html5games2/vex5main",
+        iframePath: "/games/html/vex5main",
         image: "/images/vex5.webp",
         creator: "Vex Team",
         visible: false
@@ -570,7 +570,7 @@ export default [
     {
         name: "World's Hardest Game",
         slug: "worlds-hardest-game",
-        iframePath: "/html5games2/worldshardestgamemain",
+        iframePath: "/games/html/worldshardestgamemain",
         image: "/images/worldshardestgame.webp",
         creator: "World's Hardest Game Team",
         visible: false
@@ -578,7 +578,7 @@ export default [
     {
         name: "Wordle Unlimited",
         slug: "wordle-unlimited",
-        iframePath: "/html5games2/wordleunlimitedmain",
+        iframePath: "/games/html/wordleunlimitedmain",
         image: "/images/wordleunlimited.webp",
         creator: "Wordle Unlimited Team",
         visible: false
@@ -586,7 +586,7 @@ export default [
     {
         name: "Zeepkist Crash",
         slug: "zeepkist-crash",
-        iframePath: "/html5games2/zeepkistcrash",
+        iframePath: "/games/html/zeepkistcrash",
         image: "/images/zeepkistcrash.webp",
         creator: "Zeepkist Crash Team",
         visible: true
