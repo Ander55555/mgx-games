@@ -1,13 +1,13 @@
 <script>
-	import { Games, GameIframe } from '$lib';
+	import { HtmlGames, HtmlGameIframe } from '$lib';
 	import { page } from '$app/stores';
 
 	let currentGame = null;
 
 	// Reactively update currentGame whenever the URL changes
 	$: {
-		const slug = $page.url.pathname.split('/play/')[1];
-		currentGame = Games.find((g) => g.slug === slug);
+		const slug = $page.url.pathname.split('/play/html/')[1];
+		currentGame = HtmlGames.find((g) => g.slug === slug);
 	}
 </script>
 
@@ -38,7 +38,7 @@
 
 <main>
 	{#if currentGame}
-		<GameIframe game={currentGame} />
+		<HtmlGameIframe game={currentGame} />
 	{:else}
 		<p class="loading">Loading game...</p>
 	{/if}
