@@ -4,50 +4,67 @@
 
 <main>
 	<h1 class="title">Hammerhead Games</h1>
-	<div class="cards-container">
-		{#each HtmlGames as game (game.name)}
-			{#if game.visible}
+
+	<section class="game-section">
+		<h2 class="sect-title">Popular Games</h2>
+		<div class="cards-container">
+			{#each HtmlGames as game (game.name)}
+				{#if game.visible}
+					<div class="card-wrapper">
+						<HtmlGameCard {game} />
+					</div>
+				{/if}
+			{/each}
+		</div>
+	</section>
+
+	<section class="game-section">
+		<h2 class="sect-title">Classic Games</h2>
+		<div class="cards-container">
+			{#each FlashGames as game (game.name)}
 				<div class="card-wrapper">
-					<HtmlGameCard {game} />
+					<FlashGameCard {game} />
 				</div>
-			{/if}
-		{/each}
-	</div>
-	<h1 class="title">Classic Games</h1>
-	<div class="cards-container">
-		{#each FlashGames as game (game.name)}
-			<div class="card-wrapper">
-				<FlashGameCard {game} />
-			</div>
-		{/each}
-	</div>
+			{/each}
+		</div>
+	</section>
 </main>
 
 <style>
 	main {
-		padding: 2rem;
+		padding: 3rem 2rem;
 		max-width: 1400px;
 		margin: 0 auto;
 		min-height: 100vh;
-		gap: 2rem;
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+		font-family: 'Inter', sans-serif;
+		text-align: center;
 	}
 
 	.title {
-		text-align: center;
-		font-size: 2rem;
-		margin-bottom: 2rem;
+		font-size: 2.5rem;
 		color: var(--accent-primary);
-		font-family: 'Inter', sans-serif;
+		margin-bottom: 0rem;
+	}
+
+	.game-section {
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+
+	.sect-title {
+		font-size: 1.5rem;
+		font-weight: 600;
+		color: var(--font-primary);
+		margin-bottom: 1rem;
 	}
 
 	.cards-container {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+		grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
 		gap: 1.5rem;
-		background: linear-gradient(135deg, var(--surface-dark) 0%, var(--surface-light) 100%);
-		border-radius: 16px;
-		padding: 2rem;
-		box-shadow: 0 8px 32px var(--shadow-dark);
-		border: 1px solid var(--border-light);
 	}
 </style>

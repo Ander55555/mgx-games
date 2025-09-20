@@ -5,7 +5,7 @@
 <a href={`/play/html/${game.slug}`} class="card-link">
 	<div class="card" title={game.name}>
 		<div class="image-wrapper">
-			<img src={game.image} alt={game.name} />
+			<img src={game.image} alt={game.name} loading="lazy" />
 		</div>
 		<div class="info">
 			<h4 class="gameTitle">{game.name}</h4>
@@ -16,21 +16,25 @@
 
 <style>
 	.card-link {
-		text-decoration: none; /* remove default link styling */
+		text-decoration: none;
+		display: inline-block;
 	}
 
 	.card {
 		width: 220px;
-		height: 280px;
+		height: 220px;
 		background: linear-gradient(135deg, var(--surface-dark) 0%, var(--surface-light) 100%);
 		border-radius: 12px;
 		overflow: hidden;
 		box-shadow: 0 4px 16px var(--shadow-dark);
 		border: 1px solid var(--border-light);
+		cursor: pointer;
 		display: flex;
 		flex-direction: column;
-		cursor: pointer;
-		transition: all 0.3s ease;
+		transition:
+			transform 0.3s ease,
+			box-shadow 0.3s ease,
+			border-color 0.3s ease;
 	}
 
 	.card:hover {
@@ -40,38 +44,53 @@
 	}
 
 	.image-wrapper {
-		flex: 0 0 160px;
+		flex: 1;
+		overflow: hidden;
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		overflow: hidden;
-		background: var(--bg-primary);
+		transition: transform 0.3s ease;
 	}
 
 	.image-wrapper img {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
+		transition: transform 0.3s ease;
+	}
+
+	.card:hover .image-wrapper img {
+		transform: scale(1); /* shrink proportionally on hover */
+		border-radius: 10px;
 	}
 
 	.info {
-		flex: 1;
-		padding: 0.75rem 1rem;
-		display: flex;
-		flex-direction: column;
-		justify-content: center;
 		text-align: center;
+		max-height: 0; /* hide initially */
+		opacity: 0;
+		overflow: hidden;
+		transition:
+			max-height 0.3s ease,
+			opacity 0.3s ease;
+		padding: 0 0.5rem;
+		box-sizing: border-box;
+	}
+
+	.card:hover .info {
+		max-height: 60px; /* enough for title + creator */
+		opacity: 1;
 	}
 
 	.gameTitle {
 		font-weight: bold;
 		color: var(--font-primary);
-		margin-bottom: 0.25rem;
+		margin: 0.25rem 0 0;
 		font-size: 1rem;
 	}
 
 	.gameCreator {
 		color: var(--text-secondary);
 		font-size: 0.875rem;
+		margin: 0;
 	}
 </style>

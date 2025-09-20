@@ -4,7 +4,9 @@
 		{ name: 'BiteFindr', url: 'https://bitefindr.vercel.app' },
 		{ name: 'GitHub', url: 'https://github.com/alvieg' },
 		{ name: 'TVDb', url: 'https://tvdb.vercel.app' },
-		{ name: 'DMCA', url: '/dmca' }
+		{ name: 'DMCA', url: '/dmca' },
+		{ name: 'Privacy Policy', url: '/privacy-policy' },
+		{ name: 'Terms of Service', url: '/terms-of-service' }
 	];
 </script>
 
