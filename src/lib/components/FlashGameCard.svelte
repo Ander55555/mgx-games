@@ -6,19 +6,19 @@
 	<div class="card" title={game.name}>
 		<div class="info">
 			<h4 class="gameTitle">{game.name}</h4>
-			<p class="gameCreator">{game.creator}</p>
 		</div>
 	</div>
 </a>
 
 <style>
 	.card-link {
-		text-decoration: none; /* remove default link styling */
+		text-decoration: none;
+		display: inline-block;
 	}
 
 	.card {
 		width: 220px;
-		height: 180px;
+		height: 80px; /* shorter */
 		background: linear-gradient(135deg, var(--surface-dark) 0%, var(--surface-light) 100%);
 		border-radius: 12px;
 		overflow: hidden;
@@ -27,7 +27,7 @@
 		display: flex;
 		flex-direction: column;
 		cursor: pointer;
-		transition: all 0.3s ease;
+		transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 	}
 
 	.card:hover {
@@ -38,22 +38,17 @@
 
 	.info {
 		flex: 1;
-		padding: 0.75rem 1rem;
 		display: flex;
-		flex-direction: column;
+		align-items: center;
 		justify-content: center;
 		text-align: center;
+		padding: 0 0.75rem;
 	}
 
 	.gameTitle {
 		font-weight: bold;
 		color: var(--font-primary);
-		margin-bottom: 0.25rem;
 		font-size: 1rem;
-	}
-
-	.gameCreator {
-		color: var(--text-secondary);
-		font-size: 0.875rem;
+		margin: 0;
 	}
 </style>
