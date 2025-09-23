@@ -61,7 +61,7 @@
 
 	.card:hover .image-wrapper img {
 		transform: scale(1); /* shrink proportionally on hover */
-		border-radius: 10px;
+		border-radius: 0;
 	}
 
 	.info {
@@ -84,6 +84,7 @@
 	.gameTitle {
 		font-weight: bold;
 		color: var(--font-primary);
+		margin-top: 5px !important;
 		margin: 0.25rem 0 0;
 		font-size: 1rem;
 	}
@@ -92,5 +93,6 @@
 		color: var(--text-secondary);
 		font-size: 0.875rem;
 		margin: 0;
+		margin-bottom: 5px;
 	}
 </style>

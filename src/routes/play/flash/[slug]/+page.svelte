@@ -42,6 +42,25 @@
 	{:else}
 		<p class="loading">Loading game...</p>
 	{/if}
+	<div class="ad">
+		<script
+			async
+			src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5746094822252420"
+			crossorigin="anonymous"
+		></script>
+		<!-- game page ad -->
+		<ins
+			class="adsbygoogle"
+			style="display:block"
+			data-ad-client="ca-pub-5746094822252420"
+			data-ad-slot="3115591188"
+			data-ad-format="auto"
+			data-full-width-responsive="true"
+		></ins>
+		<script>
+			(adsbygoogle = window.adsbygoogle || []).push({});
+		</script>
+	</div>
 </main>
 
 <style>
@@ -60,5 +79,14 @@
 		font-size: 1.2rem;
 		margin-top: 3rem;
 		text-align: center;
+	}
+
+	.ad {
+		width: 12px;
+		height: 10px;
+		background-color: var(--surface-light);
+		margin: 0;
+		border-radius: 5px;
+		display: block;
 	}
 </style>

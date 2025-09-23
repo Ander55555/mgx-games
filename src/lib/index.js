@@ -8,3 +8,4 @@ export { default as Footer } from './components/Footer.svelte';
 export { default as FlashGameCard } from './components/FlashGameCard.svelte';
 export { default as FlashGameIframe } from './components/FlashGameIframe.svelte';
 export { default as FlashGames } from './data/flashGames.js'
+export { default as MainAd } from './components/MainAd.svelte'
