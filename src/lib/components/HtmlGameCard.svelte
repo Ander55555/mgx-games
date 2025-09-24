@@ -9,7 +9,9 @@
 		</div>
 		<div class="info">
 			<h4 class="gameTitle">{game.name}</h4>
-			<p class="gameCreator">{game.creator}</p>
+			<p class="gameCreator">
+				{game.creator && game.creator.includes('Team') ? 'Unknown' : game.creator || 'Unknown'}
+			</p>
 		</div>
 	</div>
 </a>

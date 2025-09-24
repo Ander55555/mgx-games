@@ -7,15 +7,13 @@
 		<img src={Favicon} alt="logo" class="navlogo" />
 	</a>
 	<div class="navlinks">
-		<a href="/">
-			<span class="icon">🏡</span> Home
-		</a>
+		<a href="/">Home</a>
 	</div>
 </nav>
 
 <style>
 	nav {
-		background-color: rgba(26, 26, 46, 0.9);
+		background-color: var(--surface-dark);
 		backdrop-filter: blur(10px);
 		-webkit-backdrop-filter: blur(15px);
 		padding: 1rem 2rem;
@@ -38,7 +36,7 @@
 	nav:hover {
 		transform: translateY(-2px);
 		box-shadow: 0 8px 32px var(--shadow-dark);
-		border-color: var(--accent-blue);
+		border-color: var(--accent-purple);
 	}
 
 	.navlogo {
@@ -72,30 +70,10 @@
 	}
 
 	.navlinks a:hover {
-		background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+		background: linear-gradient(135deg, var(--accent-blue), var(--accent-orange));
 		color: white;
 		transform: translateY(-2px);
 		box-shadow: 0 4px 12px rgba(78, 205, 196, 0.3);
-		border-color: var(--accent-blue);
-	}
-
-	.navlinks a::before {
-		content: '';
-		position: absolute;
-		bottom: 0;
-		left: 50%;
-		width: 0;
-		height: 2px;
-		background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
-		transition: all 0.3s ease;
-		transform: translateX(-50%);
-	}
-
-	.navlinks a:hover::before {
-		width: 80%;
-	}
-
-	.icon {
-		font-size: 1.1rem;
+		border-color: var(--accent-purple);
 	}
 </style>

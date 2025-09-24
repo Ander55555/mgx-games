@@ -25,7 +25,7 @@
 
 <style>
 	footer {
-		background: rgba(26, 26, 46, 0.9);
+		background: var(--surface-dark);
 		backdrop-filter: blur(8px);
 		-webkit-backdrop-filter: blur(8px);
 		padding: 2rem;

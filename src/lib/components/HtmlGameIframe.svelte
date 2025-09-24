@@ -107,26 +107,10 @@
 	}
 
 	.fullscreen-btn:hover {
-		background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+		background: linear-gradient(135deg, var(--accent-blue), var(--accent-orange));
 		color: white;
 		transform: translateY(-2px);
 		box-shadow: 0 4px 12px rgba(78, 205, 196, 0.3);
-		border-color: var(--accent-blue);
-	}
-
-	.fullscreen-btn::before {
-		content: '';
-		position: absolute;
-		bottom: 0;
-		left: 50%;
-		width: 0;
-		height: 2px;
-		background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
-		transition: all 0.3s ease;
-		transform: translateX(-50%);
-	}
-
-	.fullscreen-btn:hover::before {
-		width: 80%;
+		border-color: var(--accent-purple);
 	}
 </style>

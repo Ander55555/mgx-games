@@ -1,47 +1,48 @@
 :root {
 	/* Core Backgrounds - Modern gaming site colors */
-	--bg-primary: #0f0f23;
-	--bg-secondary: #1a1a2e;
-	--bg-tertiary: #16213e;
-	--background: #0f0f23;
-	--surface-dark: #1a1a2e;
-	--surface-light: #16213e;
+	--bg-primary: #0a0a0f; /* Deep black with subtle gray */
+	--bg-secondary: #121218; /* Dark steel gray */
+	--bg-tertiary: #1c1c24; /* Slightly lighter for contrast */
+	--background: #0a0a0f;
+	--surface-dark: #121218;
+	--surface-light: #1c1c24;
 
 	/* Accent Colors - Vibrant gaming colors */
-	--accent-blue: #4ecdc4;
-	--accent-green: #45b7d1;
-	--accent-purple: #a55eea;
-	--accent-orange: #fd79a8;
-	--accent-yellow: #fdcb6e;
+	--accent-blue: #00aaff; /* Lightning glow */
+	--accent-green: #4ecdc4; /* Shark eye teal */
+	--accent-purple: #5f6a7d; /* Hammer steel tone */
+	--accent-orange: #8c5c3f; /* Hammer handle leather */
+	--accent-yellow: #d4a24f; /* Optional warm highlight (muted gold)
 
 	/* Text Colors */
-	--text-main: #ffffff;
-	--text-secondary: #b8b8b8;
-	--text-muted: #888888;
-	--font-primary: #ffffff;
-	--font-secondary: #b8b8b8;
+	--text-main: #e0e0e0; /* Soft white for readability */
+	--text-secondary: #a0a0a0; /* Muted gray for subtext */
+	--text-muted: #707070; /* Dimmed gray for hints */
+	--font-primary: #e0e0e0;
+	--font-secondary: #a0a0a0;
 
 	/* Interactive Colors */
-	--hover-highlight: #4ecdc4;
-	--button-primary: #4ecdc4;
-	--button-hover: #45b7d1;
+	--hover-highlight: #00aaff; /* Lightning glow on hover */
+	--button-primary: #4ecdc4; /* Teal button base */
+	--button-hover: #00aaff; /* Lightning hover effect */
 	--link-color: #4ecdc4;
-	--link-hover: #45b7d1;
+	--link-hover: #00aaff;
 
 	/* Border and Shadow Colors */
-	--border-light: rgba(255, 255, 255, 0.1);
-	--border-medium: rgba(255, 255, 255, 0.2);
-	--shadow-dark: rgba(0, 0, 0, 0.3);
-	--shadow-light: rgba(0, 0, 0, 0.1);
+	--border-light: rgba(255, 255, 255, 0.05);
+	--border-medium: rgba(255, 255, 255, 0.15);
+	--shadow-dark: rgba(0, 0, 0, 0.6);
+	--shadow-light: rgba(0, 0, 0, 0.2);
 }
 
-body, html {
+body,
+html {
 	min-height: 100vh;
 	width: 100%;
 	margin: 0;
 	border: none;
 	font-size: 100%;
-	font-family: 'Inter', sans-serif;
+	font-family: 'Orbitron', sans-serif;
 	background-color: var(--background);
 	color: var(--font-primary);
 	line-height: 1.6;

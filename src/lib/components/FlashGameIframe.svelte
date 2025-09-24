@@ -80,8 +80,8 @@
 
 	/* let Ruffle size itself */
 	.flash-container > * {
-		max-width: 100%;
-		max-height: 100%;
+		min-width: 100%;
+		min-height: 100%;
 		width: auto !important;
 		height: auto !important;
 		display: block;
@@ -141,10 +141,10 @@
 	}
 
 	.fullscreen-btn:hover {
-		background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+		background: linear-gradient(135deg, var(--accent-blue), var(--accent-orange));
 		color: white;
 		transform: translateY(-2px);
 		box-shadow: 0 4px 12px rgba(78, 205, 196, 0.3);
-		border-color: var(--accent-blue);
+		border-color: var(--accent-purple);
 	}
 </style>

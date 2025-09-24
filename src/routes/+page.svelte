@@ -3,10 +3,10 @@
 </script>
 
 <main>
-	<h1 class="title">Hammerhead Games</h1>
+	<h1 class="title">Hammerhead <span class="metal">GX</span></h1>
 
 	<section class="game-section">
-		<h2 class="sect-title">Popular Games</h2>
+		<h2 class="sect-title">Featured Games</h2>
 		<div class="cards-container">
 			{#each HtmlGames as game (game.name)}
 				{#if game.visible}
@@ -71,6 +71,7 @@
 </main>
 
 <style>
+	@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
 	main {
 		padding: 3rem 2rem;
 		max-width: 1400px;
@@ -79,14 +80,30 @@
 		display: flex;
 		flex-direction: column;
 		gap: 3rem;
-		font-family: 'Inter', sans-serif;
 		text-align: center;
 	}
 
 	.title {
-		font-size: 2.5rem;
+		font-size: 2rem;
 		color: var(--accent-primary);
 		margin-bottom: 0rem;
+		letter-spacing: 0.05em;
+		margin-bottom: 0rem;
+		font-family: 'Orbitron';
+	}
+
+	.metal {
+		background: linear-gradient(135deg, #a0a0a0, #5f6a7d, #a0a0a0);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		text-shadow:
+			0 1px 1px rgba(255, 255, 255, 0.1),
+			0 -1px 1px rgba(0, 0, 0, 0.4),
+			1px 0 1px rgba(0, 0, 0, 0.2),
+			-1px 0 1px rgba(255, 255, 255, 0.05);
+		letter-spacing: 0.05em;
+		margin-bottom: 0rem;
+		font-family: 'Orbitron';
 	}
 
 	.game-section {
