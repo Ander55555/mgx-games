@@ -1,6 +1,6 @@
 // place files you want to import through the `$lib` alias in this folder.
 export { default as NavBar } from './components/NavBar.svelte';
-export { default as Favicon } from './assets/favicon.ico';
+export { default as Favicon } from './assets/favicon.png';
 export { default as HtmlGameCard } from './components/HtmlGameCard.svelte';
 export { default as HtmlGames } from './data/htmlGames.js';
 export { default as HtmlGameIframe } from './components/HtmlGameIframe.svelte';

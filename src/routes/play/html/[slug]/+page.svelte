@@ -13,25 +13,25 @@
 
 <svelte:head>
 	{#if currentGame}
-		<title>{currentGame.name} | HammerHead Games</title>
+		<title>{currentGame.name} | HammerHead GX</title>
 		<meta
 			name="description"
-			content="Play {currentGame.name} by {currentGame.creator} free on HammerHead Games. No downloads, just fun."
+			content="Play {currentGame.name} by {currentGame.creator} free on HammerHead GX. No downloads, just fun."
 		/>
 
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="theme-color" content="#1a1a2e" />
 
 		<!-- Open Graph -->
-		<meta property="og:title" content="{currentGame.name} | HammerHead Games" />
+		<meta property="og:title" content="{currentGame.name} | HammerHead GX" />
 		<meta property="og:description" content="Play {currentGame.name} free in your browser." />
 		<meta property="og:image" content={currentGame.image} />
 		<meta property="og:type" content="website" />
 
 		<!-- Twitter -->
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:title" content="{currentGame.name} | HammerHead Games" />
-		<meta name="twitter:description" content="Play {currentGame.name} free on HammerHead Games." />
+		<meta name="twitter:title" content="{currentGame.name} | HammerHead GX" />
+		<meta name="twitter:description" content="Play {currentGame.name} free on HammerHead GX." />
 		<meta name="twitter:image" content={currentGame.image} />
 	{/if}
 </svelte:head>
